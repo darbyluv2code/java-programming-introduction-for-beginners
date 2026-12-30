@@ -1,5 +1,7 @@
 # Java Programming Introduction for Beginners
 
+**Updated to Java 27**
+
 [![Build Status](https://github.com/darbyluv2code/java-programming-introduction-for-beginners/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/java-programming-introduction-for-beginners/actions/workflows/build.yml)
 
 Source code for the course: [*Java Programming Introduction for Beginners*](https://www.luv2code.com/java-intro-github)
